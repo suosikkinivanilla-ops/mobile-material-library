@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:03:05.312Z",
+  "updated": "2026-12-02T12:11:47.399Z",
   "batches": [
     {
       "id": "2026-11-23",
@@ -168,9 +168,213 @@
       "date": "2026-12-01",
       "label": "三条结果示例引流 · 苏轼科普",
       "product": "花间旧事"
+    },
+    {
+      "id": "2026-12-02-huajian",
+      "date": "2026-12-02",
+      "label": "三条历史理想型 · 霍去病",
+      "product": "花间旧事"
     }
   ],
   "notes": [
+    {
+      "id": "2026-12-02-huajian-01",
+      "date": "2026-12-02",
+      "batch": "2026-12-02-huajian",
+      "product": "花间旧事",
+      "category": "直球引流",
+      "title": "历史人物里，谁最像你的理想型？",
+      "body": "赵云、李白、诸葛亮……第一眼你会选谁？\n\n图二是赵云的测试结果示例：看看你会因为什么心动，喜欢怎样的相处。24道情境题，至少完成18题就能看结果。想知道自己的答案，点本篇商品卡 💌\n\n#理想型测试 #历史人物 #花间旧事\n图中是示例，结果依答题选择而不同；人物为AI艺术演绎，相遇故事为虚构。",
+      "comment": "你先选了谁？测出来的会一样吗？",
+      "images": [
+        {
+          "label": "11-选择封面",
+          "original": "assets/2026-12-02-huajian-01-1-f1fd9b302cc6.png",
+          "full": "assets/2026-12-02-huajian-01-1-f1fd9b302cc6.jpg",
+          "thumb": "assets/2026-12-02-huajian-01-1-f1fd9b302cc6-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 2098052,
+          "bytes": 473393
+        },
+        {
+          "label": "12-真实结果示例",
+          "original": "assets/2026-12-02-huajian-01-2-971749211e8a.png",
+          "full": "assets/2026-12-02-huajian-01-2-971749211e8a.jpg",
+          "thumb": "assets/2026-12-02-huajian-01-2-971749211e8a-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 95289,
+          "bytes": 194834
+        },
+        {
+          "label": "13-测试入口",
+          "original": "assets/2026-12-02-huajian-01-3-6c4e46749f8e.png",
+          "full": "assets/2026-12-02-huajian-01-3-6c4e46749f8e.jpg",
+          "thumb": "assets/2026-12-02-huajian-01-3-6c4e46749f8e-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 66867,
+          "bytes": 152933
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-huajian-02",
+      "date": "2026-12-02",
+      "batch": "2026-12-02-huajian",
+      "product": "花间旧事",
+      "category": "直球引流",
+      "title": "这六位古人，你最想和谁相爱？",
+      "body": "李白、赵云、纳兰性德……第一眼你会选谁？\n\n图二是李白的测试结果示例：看看你会因为什么心动，喜欢怎样的相处。24道情境题，至少完成18题就能看结果。想知道自己的答案，点本篇商品卡 💌\n\n#理想型测试 #历史人物 #花间旧事\n图中是示例，结果依答题选择而不同；人物为AI艺术演绎，相遇故事为虚构。",
+      "comment": "你先选了谁？测出来的会一样吗？",
+      "images": [
+        {
+          "label": "21-选择封面",
+          "original": "assets/2026-12-02-huajian-02-1-c236468ccad6.png",
+          "full": "assets/2026-12-02-huajian-02-1-c236468ccad6.jpg",
+          "thumb": "assets/2026-12-02-huajian-02-1-c236468ccad6-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 2118716,
+          "bytes": 458721
+        },
+        {
+          "label": "22-真实结果示例",
+          "original": "assets/2026-12-02-huajian-02-2-1bd4c0d22462.png",
+          "full": "assets/2026-12-02-huajian-02-2-1bd4c0d22462.jpg",
+          "thumb": "assets/2026-12-02-huajian-02-2-1bd4c0d22462-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 92212,
+          "bytes": 187272
+        },
+        {
+          "label": "23-测试入口",
+          "original": "assets/2026-12-02-huajian-02-3-1585f43110ce.png",
+          "full": "assets/2026-12-02-huajian-02-3-1585f43110ce.jpg",
+          "thumb": "assets/2026-12-02-huajian-02-3-1585f43110ce-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 66851,
+          "bytes": 131452
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-huajian-03",
+      "date": "2026-12-02",
+      "batch": "2026-12-02-huajian",
+      "product": "花间旧事",
+      "category": "直球引流",
+      "title": "测测历史人物里，谁会是你的理想型？",
+      "body": "辛弃疾、李白、诸葛亮……第一眼你会选谁？\n\n图二是辛弃疾的测试结果示例：看看你会因为什么心动，喜欢怎样的相处。24道情境题，至少完成18题就能看结果。想知道自己的答案，点本篇商品卡 💌\n\n#理想型测试 #历史人物 #花间旧事\n图中是示例，结果依答题选择而不同；人物为AI艺术演绎，相遇故事为虚构。",
+      "comment": "你先选了谁？测出来的会一样吗？",
+      "images": [
+        {
+          "label": "31-选择封面",
+          "original": "assets/2026-12-02-huajian-03-1-1c73adef9f49.png",
+          "full": "assets/2026-12-02-huajian-03-1-1c73adef9f49.jpg",
+          "thumb": "assets/2026-12-02-huajian-03-1-1c73adef9f49-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 2214738,
+          "bytes": 560486
+        },
+        {
+          "label": "32-真实结果示例",
+          "original": "assets/2026-12-02-huajian-03-2-ab70315d778c.png",
+          "full": "assets/2026-12-02-huajian-03-2-ab70315d778c.jpg",
+          "thumb": "assets/2026-12-02-huajian-03-2-ab70315d778c-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 97892,
+          "bytes": 200544
+        },
+        {
+          "label": "33-测试入口",
+          "original": "assets/2026-12-02-huajian-03-3-adfb3dcf36b9.png",
+          "full": "assets/2026-12-02-huajian-03-3-adfb3dcf36b9.jpg",
+          "thumb": "assets/2026-12-02-huajian-03-3-adfb3dcf36b9-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 66846,
+          "bytes": 162359
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-huajian-04",
+      "date": "2026-12-02",
+      "batch": "2026-12-02-huajian",
+      "product": "花间旧事",
+      "category": "人物科普",
+      "title": "每天认识一个历史人物｜霍去病",
+      "body": "少年出征、远赴河西、驰骋漠北。霍去病短暂的一生，留下了许多被后世反复讲述的故事。\n\n这一期翻开他的经历，也看看史书里更复杂的他。你最想认识下一位谁？\n\n#霍去病 #历史人物 #每天认识一个历史人物 #花间旧事\n图片为AI艺术演绎，不代表历史人物真实相貌。",
+      "comment": "下一期你想看谁？",
+      "images": [
+        {
+          "label": "41-霍去病封面",
+          "original": "assets/2026-12-02-huajian-04-1-d94c7bcddda5.png",
+          "full": "assets/2026-12-02-huajian-04-1-d94c7bcddda5.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-1-d94c7bcddda5-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 2538136,
+          "bytes": 337175
+        },
+        {
+          "label": "42-他是谁",
+          "original": "assets/2026-12-02-huajian-04-2-e2695a10b5af.png",
+          "full": "assets/2026-12-02-huajian-04-2-e2695a10b5af.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-2-e2695a10b5af-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 1117701,
+          "bytes": 267440
+        },
+        {
+          "label": "43-初次出征",
+          "original": "assets/2026-12-02-huajian-04-3-e2bc078df94d.png",
+          "full": "assets/2026-12-02-huajian-04-3-e2bc078df94d.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-3-e2bc078df94d-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 882977,
+          "bytes": 230824
+        },
+        {
+          "label": "44-远征河西",
+          "original": "assets/2026-12-02-huajian-04-4-d68917c95864.png",
+          "full": "assets/2026-12-02-huajian-04-4-d68917c95864.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-4-d68917c95864-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 1020843,
+          "bytes": 243884
+        },
+        {
+          "label": "45-封狼居胥",
+          "original": "assets/2026-12-02-huajian-04-5-58f175f468fc.png",
+          "full": "assets/2026-12-02-huajian-04-5-58f175f468fc.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-5-58f175f468fc-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 975461,
+          "bytes": 234820
+        },
+        {
+          "label": "46-复杂的一面",
+          "original": "assets/2026-12-02-huajian-04-6-c7d48ccee957.png",
+          "full": "assets/2026-12-02-huajian-04-6-c7d48ccee957.jpg",
+          "thumb": "assets/2026-12-02-huajian-04-6-c7d48ccee957-thumb.jpg",
+          "width": 1080,
+          "height": 1440,
+          "originalBytes": 785975,
+          "bytes": 223767
+        }
+      ]
+    },
     {
       "id": "2026-12-01-huajian-01",
       "date": "2026-12-01",
